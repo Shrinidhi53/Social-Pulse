@@ -1,7 +1,7 @@
 <div align="center">
 
 # 📊 Social Pulse
-### *Evidence-First Social Listening & PR Intelligence Copilot for Skill Development & Employability*
+### *Evidence-First Social Listening & PR Intelligence Copilot for Skill Development & Employability *
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
